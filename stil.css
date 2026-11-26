@@ -1,0 +1,33 @@
+:root { --zemin: #FFF8F2; --yuzey: #FFFFFF; --murekkep: #3A2B32; --soluk: #86767C; --cizgi: #F1E4DB; --vurgu: #C9402B; --yumusak: #FFE9E2; }
+@media (prefers-color-scheme: dark) {
+  :root { --zemin: #1D1618; --yuzey: #2A2124; --murekkep: #F8EDEF; --soluk: #B9A8AD; --cizgi: #40343A; --vurgu: #FF8B76; --yumusak: #472925; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--zemin); color: var(--murekkep); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+a { color: var(--vurgu); }
+header.ust { display: flex; align-items: center; gap: 12px; max-width: 720px; margin: 0 auto; padding: 18px 20px 0; }
+header.ust img { width: 44px; height: 44px; border-radius: 12px; }
+header.ust a.ad { font-weight: 800; font-size: 20px; color: var(--murekkep); text-decoration: none; flex: 1; }
+header.ust nav a { color: var(--soluk); text-decoration: none; font-weight: 600; margin-left: 16px; font-size: 15px; }
+header.ust nav a:hover { color: var(--vurgu); }
+h1 { font-size: 30px; line-height: 1.2; margin: 18px 0 8px; }
+h2 { font-size: 20px; margin: 34px 0 8px; }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 22px; margin: 0 0 12px; }
+.kahraman { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 12px; }
+.kahraman img { width: 170px; height: 170px; object-fit: contain; }
+.kahraman div { flex: 1; min-width: 240px; }
+.slogan { color: var(--soluk); font-size: 19px; margin: 0; }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 22px 0; }
+.kart { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 20px; padding: 16px; }
+.kart b { display: block; margin-bottom: 4px; }
+.kart span { color: var(--soluk); font-size: 15px; line-height: 1.5; display: block; }
+.not { background: var(--yumusak); border-radius: 18px; padding: 14px 16px; margin: 18px 0; }
+.soluk { color: var(--soluk); font-size: 15px; }
+footer { max-width: 720px; margin: 0 auto; padding: 18px 20px 40px; color: var(--soluk); font-size: 14px; border-top: 1px solid var(--cizgi); }
+.tablo { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; font-size: 15.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--cizgi); }
+th { color: var(--soluk); font-weight: 600; }
