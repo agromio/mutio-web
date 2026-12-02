@@ -1,3 +1,3 @@
-# Mutfio web
+# Mutio web
 
-Mutfio uygulamasının tanıtım ve gizlilik sayfaları. Kaynak: uygulama deposundaki `web/` klasörü.
+Mutio uygulamasının tanıtım ve gizlilik sayfaları. Kaynak: uygulama deposundaki `web/` klasörü.
